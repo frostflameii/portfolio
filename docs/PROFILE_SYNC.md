@@ -19,7 +19,7 @@ Email · abhishekvishwakarmakv01@gmail.com
 
 ## LinkedIn projects and publication
 
-### A Fuzzy-Based Harmony Search Method for Optimizing the Traveling Salesman Problem
+### [A Fuzzy-Based Harmony Search Method for Optimizing the Traveling Salesman Problem](https://doi.org/10.1109/OTCON65728.2025.11071003)
 
 - Co-authored a paper published in the 2025 4th OPJU International Technology Conference (OTCON) on Smart Computing for Innovation and Advancement in Industry 5.0.
 - Our method integrates triangular fuzzy numbers and the Best Non-Fuzzy Performance (BNP) method into Harmony Search to handle uncertainty in route optimization.
@@ -56,7 +56,7 @@ Software engineer in Kolkata, India. I work on route optimization, medical image
 
 ## Featured work
 
-### A Fuzzy-Based Harmony Search Method for Optimizing the Traveling Salesman Problem
+### [A Fuzzy-Based Harmony Search Method for Optimizing the Traveling Salesman Problem](https://doi.org/10.1109/OTCON65728.2025.11071003)
 
 I co-authored this paper published in the 2025 4th OPJU International Technology Conference (OTCON) on Smart Computing for Innovation and Advancement in Industry 5.0. Our method integrates triangular fuzzy numbers and the Best Non-Fuzzy Performance (BNP) method into Harmony Search to handle uncertainty in route optimization.
 

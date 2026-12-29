@@ -21,7 +21,7 @@ export const profile = {
     Website: "https://tukrihandicrafts.in",
     LinkedIn: "[LINKEDIN_URL]",
     Resume: "[RESUME_URL]",
-    Paper: "[PAPER_URL]",
+    Paper: "https://doi.org/10.1109/OTCON65728.2025.11071003",
     Certificate: "[CERTIFICATE_URL]",
     Credly: "[CREDLY_URL]",
     Site: "https://frostflameii-portfolio.pages.dev",
