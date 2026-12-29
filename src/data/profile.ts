@@ -24,7 +24,7 @@ export const profile = {
     Paper: "[PAPER_URL]",
     Certificate: "[CERTIFICATE_URL]",
     Credly: "[CREDLY_URL]",
-    Site: "[SITE_URL]",
+    Site: "https://frostflameii-portfolio.pages.dev",
   },
   projects: [
     {
