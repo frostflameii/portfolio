@@ -1,10 +1,8 @@
 # Abhishek Vishwakarma | Profile sync kit
 
-## LinkedIn headline options
+## Approved LinkedIn headline
 
-1. Software Engineer | Applied Algorithms & Medical Image Processing | OTCON 2025 Co-author
-2. GATE 2026 Qualified in CS & IT | Python, Java, C++ | Cloud & Cybersecurity
-3. Software Engineer | Web Development & Cloudflare | Google Cybersecurity Professional Certificate
+Software Engineer | Applied Algorithms & Medical Image Processing | OTCON 2025 Co-author
 
 ## LinkedIn About
 
@@ -14,8 +12,19 @@ I co-authored an OTCON 2025 paper on fuzzy Harmony Search for the Traveling Sale
 
 My other projects include Derm.AI for dermatological image analysis and the production deployment of Tukri Handicrafts. I qualified in GATE 2026 for Computer Science & Information Technology and completed all nine courses of the Google Cybersecurity Professional Certificate.
 
+Portfolio · https://frostflameii-portfolio.pages.dev/
 GitHub · https://github.com/frostflameii
 Email · abhishekvishwakarmakv01@gmail.com
+
+## Profile links
+
+[LinkedIn](https://www.linkedin.com/in/abhishek-vishwakarma-530629212/) · [Coursera certificate](https://coursera.org/share/c8e3cd9c523ac61aba35244423d11bd1) · [Résumé](https://frostflameii-portfolio.pages.dev/resume.pdf)
+
+## Featured
+
+- [Portfolio](https://frostflameii-portfolio.pages.dev/)
+- [OTCON paper](https://doi.org/10.1109/OTCON65728.2025.11071003)
+- [GitHub](https://github.com/frostflameii)
 
 ## LinkedIn projects and publication
 
@@ -23,7 +32,11 @@ Email · abhishekvishwakarmakv01@gmail.com
 
 - Co-authored a paper published in the 2025 4th OPJU International Technology Conference (OTCON) on Smart Computing for Innovation and Advancement in Industry 5.0.
 - Our method integrates triangular fuzzy numbers and the Best Non-Fuzzy Performance (BNP) method into Harmony Search to handle uncertainty in route optimization.
+
+### [Interactive FHS TSP Visualizer](https://frostflameii-portfolio.pages.dev/#research)
+
 - Built a separate interactive visualizer using a 27-rule Sugeno controller.
+- Added editable cities, live convergence tracking and comparisons against nearest-neighbor and 2-opt baselines.
 
 ### Derm.AI
 
@@ -54,13 +67,15 @@ Python · Java · C++ · Linux / Kali Linux · SQL · Networking Fundamentals & 
 
 Software engineer in Kolkata, India. I work on route optimization, medical image processing and web deployment, with a focus on cloud infrastructure and cybersecurity.
 
+[Portfolio](https://frostflameii-portfolio.pages.dev/) · [Interactive FHS playground](https://frostflameii-portfolio.pages.dev/#research) · [IEEE paper](https://ieeexplore.ieee.org/document/11071003/)
+
 ## Featured work
 
 ### [A Fuzzy-Based Harmony Search Method for Optimizing the Traveling Salesman Problem](https://doi.org/10.1109/OTCON65728.2025.11071003)
 
-I co-authored this paper published in the 2025 4th OPJU International Technology Conference (OTCON) on Smart Computing for Innovation and Advancement in Industry 5.0. Our method integrates triangular fuzzy numbers and the Best Non-Fuzzy Performance (BNP) method into Harmony Search to handle uncertainty in route optimization.
+I co-authored this OTCON 2025 paper on handling uncertainty in route optimization. We combined Harmony Search with triangular fuzzy numbers and the Best Non-Fuzzy Performance (BNP) method.
 
-My portfolio includes an interactive TSP visualizer. The browser playground is a research-inspired demo. It uses a separate 27-rule Sugeno fuzzy controller and does not reproduce the paper’s method.
+In the [playground](https://frostflameii-portfolio.pages.dev/#research), move cities, step through the search and compare the best route with a greedy baseline. The demo uses a separate 27-rule Sugeno fuzzy controller inspired by the research.
 
 ### Derm.AI
 
@@ -84,5 +99,5 @@ B.Tech in Computer Science & Engineering (IoT and Cybersecurity including Blockc
 - **Google Cybersecurity Professional Certificate** — Completed all 9 courses covering Python automation, Linux, SQL, networking, threat detection and risk management.
 - **GDG Cloud Kolkata** — Active developer community participant · Build with AI Kolkata 2026, Agentic Premier League, GDG Leads Assemble
 
-[GitHub](https://github.com/frostflameii) · [Email](mailto:abhishekvishwakarmakv01@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/abhishek-vishwakarma-530629212/) · [GitHub](https://github.com/frostflameii) · [Email](mailto:abhishekvishwakarmakv01@gmail.com)
 ```

@@ -19,11 +19,10 @@ export const profile = {
     GitHub: "https://github.com/frostflameii",
     Email: "abhishekvishwakarmakv01@gmail.com",
     Website: "https://tukrihandicrafts.in",
-    LinkedIn: "[LINKEDIN_URL]",
-    Resume: "[RESUME_URL]",
+    LinkedIn: "https://www.linkedin.com/in/abhishek-vishwakarma-530629212/",
+    Resume: "/resume.pdf",
     Paper: "https://doi.org/10.1109/OTCON65728.2025.11071003",
-    Certificate: "[CERTIFICATE_URL]",
-    Credly: "[CREDLY_URL]",
+    Certificate: "https://coursera.org/share/c8e3cd9c523ac61aba35244423d11bd1",
     Site: "https://frostflameii-portfolio.pages.dev",
   },
   projects: [
@@ -64,7 +63,7 @@ export const profile = {
       name: "Google Cybersecurity Professional Certificate",
       detail:
         "Completed all 9 courses covering Python automation, Linux, SQL, networking, threat detection and risk management.",
-      links: ["Certificate", "Credly"],
+      links: ["Certificate"],
     },
     {
       name: "GDG Cloud Kolkata",
